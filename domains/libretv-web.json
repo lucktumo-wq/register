@@ -1,10 +1,9 @@
 {
-    "owner": {
-        "username": "lucktumo-wq",
-        "email": "lucktumo@gmail.com"
-    },
-    "records": {
-        "URL": "https://libretv-web.lucktumo.workers.dev"
-    },
-    "proxied": true
+  "owner": {
+    "username": "lucktumo-wq",
+    "email": "lucktumo@gmail.com"
+  },
+  "records": {
+    "URL": "https://libretv-web.lucktumo.workers.dev"
+  }
 }
